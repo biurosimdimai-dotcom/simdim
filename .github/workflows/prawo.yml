@@ -1,0 +1,20 @@
+name: Sprawdzenie podstawy prawnej (Prawo budowlane)
+on:
+  schedule:
+    - cron: '0 4 * * 1'   # w każdy poniedziałek ok. 5:00–6:00 czasu polskiego
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sprawdz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pobierz stan ustawy z API Sejmu
+        run: python3 .github/prawo.py
+      - name: Zapisz wynik
+        run: |
+          git config user.name "SIMDIM"
+          git config user.email "noreply@simdim.local"
+          git add prawo.json
+          git diff --cached --quiet || (git commit -m "Podstawa prawna: automatyczne sprawdzenie $(date -u +%F)" && git push)

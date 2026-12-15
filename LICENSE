@@ -1,0 +1,9 @@
+SIMDIM – aplikacja Biura Projektowego SIMDIM
+© 2026 Biuro Projektowe SIMDIM – mgr inż. Łukasz Sławiński, Włodawa. Wszelkie prawa zastrzeżone.
+
+Pliki w tym repozytorium służą wyłącznie do udostępniania aplikacji jej licencjonowanym użytkownikom.
+Nie udziela się żadnej licencji na kopiowanie, modyfikowanie, dekompilację, rozpowszechnianie
+ani tworzenie utworów zależnych. Korzystanie z aplikacji – wyłącznie na warunkach licencji użytkownika
+wyświetlanej w aplikacji, z ważnym kodem aktywacyjnym.
+
+Biblioteki w folderze lib/ (pdf.js, JSZip, Tesseract.js) pozostają na swoich licencjach otwartych.

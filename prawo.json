@@ -1,0 +1,34 @@
+{
+ "ok": true,
+ "sprawdzono": "2026-12-14T05:45Z",
+ "zrodlo": "api.sejm.gov.pl (ELI / ISAP)",
+ "akt": "Dz. U. z 1994 r. poz. 414",
+ "tytul": "Ustawa z dnia 7 lipca 1994 r. - Prawo budowlane.",
+ "wMocy": "IN_FORCE",
+ "tj": {
+  "id": "DU/2026/524",
+  "opis": "Dz. U. z 2026 r. poz. 524",
+  "ogloszono": "2026-03-27"
+ },
+ "dzu": "t.j. Dz. U. z 2026 r. poz. 524 z późn. zm.",
+ "zmiany": [
+  {
+   "id": "DU/2026/1347",
+   "opis": "Dz. U. z 2026 r. poz. 1347 – Ustawa z dnia 4 września 2026 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw",
+   "ogloszono": "2026-09-04",
+   "wejscie": "2026-12-01"
+  },
+  {
+   "id": "DU/2026/1161",
+   "opis": "Dz. U. z 2026 r. poz. 1161 – Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o samorządach zawodowych architektów oraz inżynierów budownictwa oraz ustawy - Prawo budowlane",
+   "ogloszono": "2026-07-31",
+   "wejscie": "2026-10-02"
+  },
+  {
+   "id": "DU/2026/646",
+   "opis": "Dz. U. z 2026 r. poz. 646 – Ustawa z dnia 17 kwietnia 2026 r. o zmianie ustawy o ochronie ludności i obronie cywilnej oraz niektórych innych ustaw",
+   "ogloszono": "2026-04-17",
+   "wejscie": "2026-05-29"
+  }
+ ]
+}
